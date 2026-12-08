@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE = 'hisham6/hello-flask'
+        IMAGE = 'hisham66/hello-flask'
     }
 
     stages {
